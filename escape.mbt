@@ -99,7 +99,7 @@ pub fn escape(text : String, mode : EscapeMode) -> String {
     return text
   }
   let len = text.length()
-  let buf = StringBuilder(size_hint=len + 16)
+  let buf = StringBuilder(capacity=len + 16)
 
   buf.write_stringview(text[0:first])
 

@@ -129,7 +129,7 @@ pub fn unescape(text : String) -> String {
   let mut copy_start = 0
   let mut i = 0
   let mut found = false
-  let buf = StringBuilder(size_hint=len)
+  let buf = StringBuilder(capacity=len)
 
   let flush_text = fn(end_idx : Int32) {
     if end_idx > copy_start {
